@@ -1,0 +1,19 @@
+{
+  "dependencies": {
+    "express": "^5.2.1",
+    "ioredis": "^5.11.1"
+  },
+  "name": "08-live-admin-notifications-pubsub",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/index.js",
+  "devDependencies": {},
+  "scripts": {
+    "subscriber": "node --watch src/subscriber.js",
+    "api": "node --watch src/api.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}
